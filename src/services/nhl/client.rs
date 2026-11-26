@@ -15,7 +15,7 @@ pub enum NhlEndpoint<'a> {
     StandingsNow,
     StandingsByYear(u32),
     TeamDetails { id: &'a str },
-    PlayerDetail {id: &'a str },
+    PlayerDetail { id: &'a str },
 }
 
 impl<'a> Endpoint for NhlEndpoint<'a> {

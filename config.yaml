@@ -1,0 +1,11 @@
+database:
+  path: "database.db"
+
+services:
+  khl:
+    base_url: "https://www.khl.ru"
+    timeout: 60
+
+  nhl:
+    base_url: "https://api-web.nhle.com/v1"
+    timeout: 60
