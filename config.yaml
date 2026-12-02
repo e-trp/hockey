@@ -1,5 +1,5 @@
 database:
-  path: "database.db"
+  path: ${DATABASE_URL:-"data.db"}
 
 services:
   khl:
